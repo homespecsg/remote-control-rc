@@ -16,7 +16,8 @@ tested in either version.
   there is also ALL. The display shows the receiver's name and its answer.
 - Pairing: hold left and right until the display shows PAIR while the receiver has its pairing window open. During pairing,
   down removes the selected receiver and stop leaves.
-- On battery the remote sleeps after `awake_s` and wakes on a button, which is then carried out.
+- On battery the remote sleeps after `awake_s` and wakes on up, down, left or right; that press is then carried out. The stop
+  button cannot wake it (IO10 is not a wake-up pin of the ESP32-C3).
 - Settings over USB: `show`, `set <name> <value>`, `forget all`.
 
 Left out on purpose: searching radio channels, polling the position while something moves. Remote and receivers therefore share
